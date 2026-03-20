@@ -75,6 +75,23 @@ Then press `⌘ + R` to build and run.
 
 ---
 
+## Resume-Ready Impact Points
+
+Use these as base bullets for your resume (or give them to an LLM to refine):
+
+- Built a native macOS productivity timer that replaces paid alternatives with a free, open-source menu bar experience.
+- Designed a real-time Pomodoro + quick timer engine with focus/break phase transitions and configurable session counts.
+- Implemented global hotkeys (⌘ + Shift + T/P/R/S) and menu bar controls for instant access from any app.
+- Persisted completed sessions with SwiftData and surfaced analytics across daily/weekly/monthly/yearly ranges.
+- Engineered a flexible preset system with default templates and unlimited custom configurations.
+- Created a glassmorphism design system with reusable SwiftUI modifiers and automatic dark/light mode support.
+- Added completion notifications and system sound cues for focus/break transitions.
+- Built a statistics dashboard with charts that visualize focus history and total time invested.
+- Implemented sleep/wake handling to prevent timer drift and preserve session accuracy.
+- Structured the app using Observable/MVVM patterns to keep state predictable and UI responsive.
+
+---
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
